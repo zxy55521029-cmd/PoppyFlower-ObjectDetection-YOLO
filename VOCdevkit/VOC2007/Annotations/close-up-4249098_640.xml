@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>close-up-4249098_640.jpg</filename>
+	<path>D:\VOC2007\JPEGImages\close-up-4249098_640.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>427</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>53</xmin>
+			<ymin>102</ymin>
+			<xmax>357</xmax>
+			<ymax>342</ymax>
+		</bndbox>
+	</object>
+</annotation>

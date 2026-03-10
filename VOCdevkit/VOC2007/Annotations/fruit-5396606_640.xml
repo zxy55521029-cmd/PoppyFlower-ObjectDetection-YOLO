@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImage</folder>
+	<filename>fruit-5396606_640.jpg</filename>
+	<path>C:\Users\GYQ\Desktop\VOCdevkit\VOC2007\JPEGImage\fruit-5396606_640.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>427</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>471</xmin>
+			<ymin>250</ymin>
+			<xmax>604</xmax>
+			<ymax>385</ymax>
+		</bndbox>
+	</object>
+</annotation>

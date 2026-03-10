@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>poppy-field-3454439_640.jpg</filename>
+	<path>C:\Users\86130\Desktop\罂粟花\VOC2007\JPEGImages\poppy-field-3454439_640.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>427</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>175</xmin>
+			<ymin>78</ymin>
+			<xmax>427</xmax>
+			<ymax>350</ymax>
+		</bndbox>
+	</object>
+</annotation>

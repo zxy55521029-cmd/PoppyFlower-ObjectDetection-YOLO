@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>cornflower-5427048_640.jpg</filename>
+	<path>D:\VOC2007\JPEGImages\cornflower-5427048_640.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>480</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>104</xmin>
+			<ymin>225</ymin>
+			<xmax>360</xmax>
+			<ymax>459</ymax>
+		</bndbox>
+	</object>
+</annotation>

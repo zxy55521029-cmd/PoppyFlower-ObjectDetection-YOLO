@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>poppy-flower-5439773_640.jpg</filename>
+	<path>D:\VOC2007\JPEGImages\poppy-flower-5439773_640.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>427</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>203</xmin>
+			<ymin>19</ymin>
+			<xmax>573</xmax>
+			<ymax>404</ymax>
+		</bndbox>
+	</object>
+</annotation>

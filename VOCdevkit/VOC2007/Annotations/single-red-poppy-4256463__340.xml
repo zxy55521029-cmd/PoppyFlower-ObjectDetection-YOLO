@@ -1,0 +1,26 @@
+<annotation>
+	<folder>poppy_jpg</folder>
+	<filename>single-red-poppy-4256463__340.jpg</filename>
+	<path>D:\YOLO_V5\Recognition_Poppy\poppy_jpg\single-red-poppy-4256463__340.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>510</width>
+		<height>340</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>248</xmin>
+			<ymin>76</ymin>
+			<xmax>438</xmax>
+			<ymax>234</ymax>
+		</bndbox>
+	</object>
+</annotation>

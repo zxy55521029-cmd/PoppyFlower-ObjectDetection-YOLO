@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImage</folder>
+	<filename>nature-6062801_1280.jpg</filename>
+	<path>C:\Users\GYQ\Desktop\VOCdevkit\VOC2007\JPEGImage\nature-6062801_1280.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>960</width>
+		<height>1280</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>259</xmin>
+			<ymin>501</ymin>
+			<xmax>783</xmax>
+			<ymax>1033</ymax>
+		</bndbox>
+	</object>
+</annotation>

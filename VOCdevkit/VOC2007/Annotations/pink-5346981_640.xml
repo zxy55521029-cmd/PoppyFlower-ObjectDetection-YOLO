@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImage</folder>
+	<filename>pink-5346981_640.jpg</filename>
+	<path>C:\Users\GYQ\Desktop\VOCdevkit\VOC2007\JPEGImage\pink-5346981_640.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>480</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Poppy</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>45</xmin>
+			<ymin>161</ymin>
+			<xmax>402</xmax>
+			<ymax>503</ymax>
+		</bndbox>
+	</object>
+</annotation>
